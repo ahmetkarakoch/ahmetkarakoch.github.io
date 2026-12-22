@@ -516,6 +516,17 @@ main, .topbar, .footer {
   text-align: right;
 }
 
+.sec-note-wide {
+  max-width: none;
+  flex-shrink: 1;
+}
+
+@media (min-width: 1080px) {
+  .sec-note-wide {
+    white-space: nowrap;
+  }
+}
+
 /* Project Cards */
 .project-grid {
   display: grid;
